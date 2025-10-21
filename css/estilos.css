@@ -1,0 +1,265 @@
+/* ================== ESTILOS GENERALES ================== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f2;
+  margin: 0;
+  padding-top: 80px; /* Espacio para el header fijo */
+}
+
+button {
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid #FCD200;
+  background-color: #FFD814;
+}
+
+button:hover {
+  background-color: #F7CA00;
+}
+
+/* ================== HEADER ================== */
+.header {
+  height: 60px;
+  background-color: #131921;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  position: fixed; /* Fija el header en la parte superior */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.header-section {
+  display: flex;
+  align-items: center;
+}
+
+.amazon-logo {
+  width: 100px;
+}
+
+.header-middle-section {
+  flex: 1; /* Ocupa el espacio disponible */
+  margin: 0 20px;
+  display: flex;
+}
+
+.search-bar {
+  flex: 1;
+  height: 40px;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  padding-left: 15px;
+  font-size: 16px;
+}
+
+.search-button {
+  background-color: #FEBD69;
+  border: none;
+  width: 45px;
+  height: 40px;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Estilo para el nuevo icono de lupa de Font Awesome */
+.fa-magnifying-glass {
+  font-size: 18px; /* Controla el tamaño como si fuera texto */
+  color: #0F1111; /* Cambia el color si lo necesitas */
+}
+
+.header-right-section a {
+  color: white;
+  text-decoration: none;
+  padding: 0 10px;
+}
+
+.returns-text, .orders-text {
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.orders-text {
+  font-weight: bold;
+}
+
+.cart-link {
+  display: flex;
+  align-items: center;
+}
+
+/* Estilo para el nuevo icono del carrito de Font Awesome */
+.fa-cart-shopping {
+  font-size: 26px;      /* Controla el tamaño del icono */
+  color: white;         /* Asegura que sea blanco como el texto */
+  margin-right: 5px;    /* Añade un pequeño espacio a la derecha */
+}
+
+.cart-text {
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+
+/* ================== PÁGINA DE PRODUCTOS (index.html) ================== */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Diseño responsivo */
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-container {
+  background-color: white;
+  border: 1px solid #DDD;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-image {
+  max-width: 100%;
+  height: 180px;
+  object-fit: contain; /* Asegura que la imagen no se deforme */
+  margin-bottom: 15px;
+}
+
+.product-name {
+  font-size: 16px;
+  margin-bottom: 10px;
+  height: 40px; /* Altura fija para alinear los productos */
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.add-to-cart-button {
+  width: 150px;
+  padding: 10px;
+  font-size: 15px;
+}
+
+
+/* ================== PÁGINA DE CHECKOUT (checkout.html) ================== */
+main h1 {
+  text-align: center;
+  font-weight: 500;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Columna izquierda más ancha */
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cart-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #DDD;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.item-details .item-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.item-details .item-price {
+  color: #B12704;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.order-summary {
+  background-color: white;
+  border: 1px solid #DDD;
+  border-radius: 8px;
+  padding: 20px;
+  height: fit-content; /* Para que no ocupe toda la altura */
+}
+
+.order-summary h3 {
+  margin-top: 0;
+  border-bottom: 1px solid #DDD;
+  padding-bottom: 10px;
+}
+
+.order-summary div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.order-summary .order-total {
+  font-size: 20px;
+  font-weight: bold;
+  color: #B12704;
+  border-top: 1px solid #DDD;
+  padding-top: 15px;
+}
+
+.order-summary button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+/* Filtro para cambiar el logo negro a blanco */
+.amazon-logo {
+  filter: invert(1);
+}
+
+/* ================== ESTILOS CHECKOUT (NUEVOS) ================== */
+.item-quantity-controls {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.quantity-btn {
+  background-color: #f0f2f2;
+  border: 1px solid #adb1b8;
+  border-radius: 4px;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 18px;
+  margin: 0 5px;
+}
+
+.quantity-btn:hover {
+  background-color: #e7e9ec;
+}
+
+.item-quantity {
+  margin: 0 5px;
+}
+
+.delete-link {
+  color: #007185;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.delete-link:hover {
+  text-decoration: underline;
+  color: #C7511F;
+}
